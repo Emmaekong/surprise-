@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f5">
+<title>A little surprise for Anita ❤️</title>
+<style>
+:root{--rose:#d9577d;--deep:#8d3155;--ink:#603a4a;--paper:#fffafc;--pink:#ffe5ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 15% 15%,#fff 0 8%,transparent 30%),linear-gradient(145deg,#fff7fa,#fce4ed 55%,#fff9fb);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:radial-gradient(#d9577d 1px,transparent 1px);background-size:25px 25px}
+.petal{position:fixed;top:-30px;z-index:0;pointer-events:none;color:#e58aa5;opacity:.65;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(520deg);opacity:.05}}
+main{position:relative;z-index:1;width:min(92%,760px);margin:0 auto;padding:46px 0 70px}
+.hero{text-align:center;min-height:78vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font:600 10px/1.5 Arial,sans-serif;color:#b75c7b}
+h1{font-size:clamp(2.5rem,8vw,5rem);font-weight:400;line-height:1.05;margin:16px 0 10px;color:#963b5c}
+h1 span{font-style:italic;color:#d9577d}
+.subtitle{font-size:1.05rem;line-height:1.7;max-width:420px;color:#876475}
+.rose-mark{font-size:3rem;display:block;filter:drop-shadow(0 7px 12px #d9577d33);animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(9deg) translateY(-5px)}}
+.open-btn,.continue-btn{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(135deg,#d9577d,#a83f65);color:white;font:600 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:0 12px 28px #b84d7333;transition:transform .25s,box-shadow .25s}
+.open-btn:hover,.continue-btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px #b84d7344}
+.hint{font:11px Arial,sans-serif;letter-spacing:.08em;color:#b08091;margin-top:16px}
+.envelope-wrap{width:min(88vw,380px);height:250px;position:relative;margin:38px auto 0;perspective:1000px;cursor:pointer}
+.envelope{position:absolute;inset:35px 0 0;background:#f4b8c9;border-radius:8px;box-shadow:0 22px 50px #9e48642b;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f9d4df,#e99db5);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3;border-radius:8px}
+.flap{position:absolute;top:35px;left:0;width:100%;height:190px;background:#e88eaa;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform 1s ease;z-index:4}
+.seal{position:absolute;z-index:5;top:118px;left:50%;transform:translateX(-50%);width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#b84c70;color:#fff;font-size:20px;box-shadow:0 4px 12px #8d315544;transition:opacity .5s}
+.letter-peek{position:absolute;z-index:2;left:8%;width:84%;height:180px;top:0;background:#fffdfd;border-radius:5px;display:grid;place-items:center;color:#b24d70;font-style:italic;transition:transform 1s ease}
+.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:1}
+.envelope-wrap.open .letter-peek{transform:translateY(-125px)}
+.envelope-wrap.open .seal{opacity:0}
+.letter{display:none;background:rgba(255,255,255,.82);border:1px solid #f3cbd7;border-radius:20px;padding:clamp(24px,5vw,48px);box-shadow:0 25px 70px #9c4c6820;backdrop-filter:blur(10px);margin:25px 0 0;animation:rise .9s both}
+.letter.visible{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.letter h2{font-size:2rem;font-weight:400;color:#a23f61;margin:0 0 25px}
+.letter p{font-size:1.04rem;line-height:1.95;margin:0 0 19px;opacity:0;transform:translateY(12px);transition:opacity .7s,transform .7s}
+.letter p.show{opacity:1;transform:none}
+.question{font-size:clamp(1.5rem,5vw,2.3rem)!important;line-height:1.4!important;text-align:center;color:#a43f62;font-style:italic;margin:34px 0!important}
+.signature{text-align:right;font-style:italic;color:#a23f61;font-size:1.2rem!important}
+.heartline{text-align:center;color:#d9577d;font-size:1.5rem;letter-spacing:.4em;margin-top:24px}
+.footer{text-align:center;font:10px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#b78b9b;margin-top:35px}
+@media(max-width:520px){main{padding-top:25px}.hero{min-height:78vh}.envelope-wrap{height:220px}.envelope{top:25px}.flap{top:25px}.seal{top:108px}.letter{padding:25px 21px}.letter p{font-size:1rem;line-height:1.85}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.memories{margin:0 0 65px;padding:32px 0 10px}
+.memory-heading{text-align:center;margin:0 auto 28px}
+.memory-heading h2{font-size:clamp(2rem,6vw,3.1rem);font-weight:400;color:#963b5c;margin:10px 0}
+.memory-heading h2 span{color:#d9577d}
+.memory-heading p{color:#986f80;font-size:1rem}
+.featured-photo{width:min(100%,430px);margin:0 auto 34px;padding:12px 12px 18px;background:#fff;border:1px solid #f1cfda;box-shadow:0 16px 40px #9c4c681c;transform:rotate(-1deg)}
+.featured-photo img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:center 35%;border-radius:3px}
+.featured-photo figcaption,.memory-video figcaption{text-align:center;color:#986477;font-style:italic;font-size:.94rem;padding:12px 4px 0}
+.memory-intro{text-align:center;color:#a14b6a;font-size:1.25rem;font-style:italic;margin:35px 0 18px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.memory-video{margin:0;padding:9px 9px 14px;background:rgba(255,255,255,.82);border:1px solid #f2d2dc;border-radius:13px;box-shadow:0 10px 28px #9c4c6810}
+.memory-video video{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#f7e1e8;border-radius:8px}
+.memory-note{text-align:center;font:11px Arial,sans-serif;letter-spacing:.04em;color:#ae8292;margin:20px 0 0}
+@media(max-width:520px){.video-grid{gap:10px}.memory-video{padding:6px 6px 11px}.memory-video figcaption{font-size:.82rem}}
+
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="top">
+  <span class="rose-mark" aria-hidden="true">🌹</span>
+  <div class="eyebrow">A little something from my heart</div>
+  <h1>For you, <span>Anita</span></h1>
+  <p class="subtitle">Some feelings deserve a little more than an ordinary message. I made this just for you.</p>
+  <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+    <div class="letter-peek">A note, from Emmanuel ♡</div>
+    <div class="envelope"></div><div class="flap"></div><div class="seal">♥</div>
+  </div>
+  <button class="open-btn" id="openBtn">Open your letter</button>
+  <div class="hint">A small surprise is waiting inside</div>
+</section>
+
+
+<section class="memories" id="memories">
+  <div class="memory-heading">
+    <div class="eyebrow">Little moments, lasting memories</div>
+    <h2>Our little memories <span>♡</span></h2>
+    <p>Some moments are worth keeping close.</p>
+  </div>
+  <figure class="featured-photo">
+    <img src="assets/anita-photo.jpg" alt="A favourite photo of Anita">
+    <figcaption>A little moment I wanted to keep close 🌹</figcaption>
+  </figure>
+  <div class="memory-intro">A few moments from our camera roll</div>
+  <div class="video-grid">
+    <figure class="memory-video"><video class="memory-clip" src="assets/memory-1.mp4" playsinline muted loop preload="metadata" controls></video><figcaption>One of our moments ♡</figcaption></figure>
+    <figure class="memory-video"><video class="memory-clip" src="assets/memory-2.mp4" playsinline muted loop preload="metadata" controls></video><figcaption>A memory to keep</figcaption></figure>
+    <figure class="memory-video"><video class="memory-clip" src="assets/memory-3.mp4" playsinline muted loop preload="metadata" controls></video><figcaption>Little things that matter</figcaption></figure>
+    <figure class="memory-video"><video class="memory-clip" src="assets/memory-4.mp4" playsinline muted loop preload="metadata" controls></video><figcaption>Another page in our story</figcaption></figure>
+    <figure class="memory-video"><video class="memory-clip" src="assets/memory-5.mp4" playsinline muted loop preload="metadata" controls></video><figcaption>A moment worth remembering</figcaption></figure>
+  </div>
+  <p class="memory-note">Tap any video to hear its original sound.</p>
+</section>
+
+<article class="letter" id="letter">
+  <h2>To Anita <span style="color:#d9577d">♥</span></h2>
+  <p>There are so many things I wish I could say to you, but I hope this letter helps me express what is in my heart.</p>
+  <p>I know I've made mistakes. I've had moments when I didn't understand what you needed, when I didn't give you enough space, and when my actions may have made things more difficult than they should have been.</p>
+  <p>I've taken time to reflect on everything, and I've learned from those mistakes. I've realised that loving someone isn't just about wanting to be around them all the time. It's also about understanding, patience, respect, trust and giving each other room to breathe and grow.</p>
+  <p>I'm not writing this to pretend that the past never happened or that a few words can fix everything. I know that genuine change takes time, and I'm willing to let my actions speak louder than my promises.</p>
+  <p>Anita, I still care about you, and what we shared means a lot to me. I miss the beautiful moments, the conversations, the laughter and the little things that made us special.</p>
+  <p>I know I cannot change yesterday, but I would genuinely love the opportunity to do better tomorrow.</p>
+  <p class="question">Can you give me another chance?</p>
+  <p>Not to repeat the same mistakes, but to build something healthier, more understanding and more beautiful together.</p>
+  <p>I don't expect an immediate answer, and I respect whatever you decide. I just didn't want to leave these feelings unexpressed.</p>
+  <p>Thank you for being someone who has meant so much to me.</p>
+  <p class="signature">With love,<br><strong>Emmanuel ❤️</strong></p>
+  <div class="heartline">♡ ♥ ♡</div>
+</article>
+<div class="footer">Made with care · Just for Anita</div>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const openBtn=document.getElementById('openBtn');
+const letter=document.getElementById('letter');
+let opened=false;
+function openLetter(){
+ if(opened)return; opened=true;
+ envelope.classList.add('open'); openBtn.textContent='Your letter is opening…';
+ setTimeout(()=>{
+   letter.classList.add('visible');
+   document.querySelectorAll('.letter p').forEach((p,i)=>setTimeout(()=>p.classList.add('show'),350+i*480));
+   setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'start'}),450);
+   openBtn.textContent='A message from Emmanuel';
+   openBtn.disabled=true;
+ },850);
+}
+openBtn.addEventListener('click',openLetter);
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+
+const clips=[...document.querySelectorAll('.memory-clip')];
+if('IntersectionObserver' in window){
+ const videoObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   const v=entry.target;
+   if(entry.isIntersecting){v.play().catch(()=>{});}
+   else{v.pause();}
+  });
+ },{threshold:0.55});
+ clips.forEach(v=>videoObserver.observe(v));
+}
+clips.forEach(v=>v.addEventListener('volumechange',()=>{if(!v.muted) clips.forEach(other=>{if(other!==v){other.muted=true;}});}));
+
+const symbols=['✿','♡','❀','♥'];
+for(let i=0;i<18;i++){
+ const p=document.createElement('span');p.className='petal';p.textContent=symbols[i%symbols.length];
+ p.style.left=(Math.random()*100)+'vw';p.style.fontSize=(10+Math.random()*13)+'px';
+ p.style.animationDuration=(11+Math.random()*14)+'s';p.style.animationDelay=(-Math.random()*20)+'s';
+ p.style.setProperty('--drift',(Math.random()*140-70)+'px');document.body.appendChild(p);
+}
+</script>
+</body>
+</html>
